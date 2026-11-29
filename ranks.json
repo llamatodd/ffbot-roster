@@ -3006,5 +3006,13 @@
     "unit": "Isaaru",
     "role": "DPS",
     "ascension": 0
+  },
+  {
+    "username": "SWTopher",
+    "rank": 108,
+    "awakeningPercent": 0,
+    "unit": "Snow",
+    "role": "Tank",
+    "ascension": 0
   }
 ]
