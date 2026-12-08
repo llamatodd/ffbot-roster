@@ -3014,5 +3014,13 @@
     "unit": "Snow",
     "role": "Tank",
     "ascension": 0
+  },
+  {
+    "username": "TheAuspiciousTurtle",
+    "rank": 109,
+    "awakeningPercent": 0,
+    "unit": "Cloud",
+    "role": "DPS",
+    "ascension": 0
   }
 ]
