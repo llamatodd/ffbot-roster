@@ -3022,5 +3022,13 @@
     "unit": "Cloud",
     "role": "DPS",
     "ascension": 0
+  },
+  {
+    "username": "rose_canvas",
+    "rank": 109,
+    "awakeningPercent": 0,
+    "unit": "Rikku X2",
+    "role": "DPS",
+    "ascension": 0
   }
 ]
