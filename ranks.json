@@ -3038,5 +3038,13 @@
     "unit": "Margy",
     "role": "DPS",
     "ascension": 0
+  },
+  {
+    "username": "Spokavriel_DTS",
+    "rank": 110,
+    "awakeningPercent": 0,
+    "unit": "Elena",
+    "role": "Support",
+    "ascension": 0
   }
 ]
