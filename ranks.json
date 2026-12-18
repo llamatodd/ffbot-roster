@@ -3046,5 +3046,13 @@
     "unit": "Elena",
     "role": "Support",
     "ascension": 0
+  },
+  {
+    "username": "JasnPrime",
+    "rank": 110,
+    "awakeningPercent": 0,
+    "unit": "Tifa",
+    "role": "DPS",
+    "ascension": 0
   }
 ]
