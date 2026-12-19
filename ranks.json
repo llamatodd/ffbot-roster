@@ -3054,5 +3054,69 @@
     "unit": "Tifa",
     "role": "DPS",
     "ascension": 0
+  },
+  {
+    "username": "BotRix",
+    "rank": 110,
+    "awakeningPercent": 0,
+    "unit": "Edge",
+    "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "LordDonkyPunch",
+    "rank": 110,
+    "awakeningPercent": 0,
+    "unit": "Yuna X2",
+    "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "KegarnWang",
+    "rank": 110,
+    "awakeningPercent": 0,
+    "unit": "Paine",
+    "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "Swisscheeze56",
+    "rank": 110,
+    "awakeningPercent": 0,
+    "unit": "Blank",
+    "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "Zetkeo",
+    "rank": 110,
+    "awakeningPercent": 0,
+    "unit": "Marcus",
+    "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "Snoochie86",
+    "rank": 110,
+    "awakeningPercent": 0,
+    "unit": "Eiko",
+    "role": "Healer",
+    "ascension": 0
+  },
+  {
+    "username": "bigknockaz",
+    "rank": 110,
+    "awakeningPercent": 0,
+    "unit": "Cecil",
+    "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "KickBot",
+    "rank": 110,
+    "awakeningPercent": 0,
+    "unit": "Faris",
+    "role": "Support",
+    "ascension": 0
   }
 ]
