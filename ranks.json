@@ -3158,5 +3158,29 @@
     "unit": "Palom",
     "role": "DPS",
     "ascension": 0
+  },
+  {
+    "username": "Primarchh1775",
+    "rank": 110,
+    "awakeningPercent": 0,
+    "unit": "Auron Young",
+    "role": "Tank",
+    "ascension": 0
+  },
+  {
+    "username": "EmptySpiral14w",
+    "rank": 110,
+    "awakeningPercent": 0,
+    "unit": "Galuf",
+    "role": "Tank",
+    "ascension": 0
+  },
+  {
+    "username": "TraumaTuna",
+    "rank": 110,
+    "awakeningPercent": 0,
+    "unit": "Ultimecia",
+    "role": "DPS",
+    "ascension": 0
   }
 ]
