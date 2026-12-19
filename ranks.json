@@ -3107,8 +3107,8 @@
     "username": "bigknockaz",
     "rank": 110,
     "awakeningPercent": 0,
-    "unit": "Cecil",
-    "role": "DPS",
+    "unit": "Ovelia",
+    "role": "Healer",
     "ascension": 0
   },
   {
@@ -3188,6 +3188,14 @@
     "rank": 110,
     "awakeningPercent": 0,
     "unit": "Sephiroth",
+    "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "muhnyple",
+    "rank": 110,
+    "awakeningPercent": 0,
+    "unit": "Tellah",
     "role": "DPS",
     "ascension": 0
   }
