@@ -3318,5 +3318,13 @@
     "unit": "Yuffie",
     "role": "DPS",
     "ascension": 0
+  },
+  {
+    "username": "nothingisnoise",
+    "rank": 117,
+    "awakeningPercent": 0,
+    "unit": "Umaro",
+    "role": "Tank",
+    "ascension": 0
   }
 ]
