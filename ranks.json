@@ -3182,5 +3182,13 @@
     "unit": "Ultimecia",
     "role": "DPS",
     "ascension": 0
+  },
+  {
+    "username": "AterMedicus",
+    "rank": 110,
+    "awakeningPercent": 0,
+    "unit": "Sephiroth",
+    "role": "DPS",
+    "ascension": 0
   }
 ]
