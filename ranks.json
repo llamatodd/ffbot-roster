@@ -1,7 +1,7 @@
 [
   {
     "username": "llamatodd",
-    "rank": 2,
+    "rank": 3,
     "awakeningPercent": 978,
     "unit": "Orlandeau",
     "role": "DPS",
@@ -250,7 +250,7 @@
   {
     "username": "Sarah_Orion",
     "rank": 2,
-    "awakeningPercent": 978,
+    "awakeningPercent": 980,
     "unit": "Exdeath",
     "role": "",
     "ascension": 84
@@ -409,7 +409,7 @@
   },
   {
     "username": "SnoochieBoochie_",
-    "rank": 2,
+    "rank": 3,
     "awakeningPercent": 978,
     "unit": "Dangerniel",
     "role": "Tank",
@@ -417,7 +417,7 @@
   },
   {
     "username": "seika",
-    "rank": 2,
+    "rank": 3,
     "awakeningPercent": 978,
     "unit": "Thancred",
     "role": "Tank",
@@ -1433,7 +1433,7 @@
   },
   {
     "username": "Astaemos",
-    "rank": 2,
+    "rank": 3,
     "awakeningPercent": 978,
     "unit": "Rude",
     "role": "Tank",
@@ -1497,7 +1497,7 @@
   },
   {
     "username": "Starbuk",
-    "rank": 2,
+    "rank": 3,
     "awakeningPercent": 978,
     "unit": "Rydia",
     "role": "DPS",
