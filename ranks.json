@@ -3222,5 +3222,29 @@
     "unit": "Delita",
     "role": "Support",
     "ascension": 0
+  },
+  {
+    "username": "Ka1ergi",
+    "rank": 116,
+    "awakeningPercent": 0,
+    "unit": "Ghido",
+    "role": "Tank",
+    "ascension": 0
+  },
+  {
+    "username": "FangCollector",
+    "rank": 116,
+    "awakeningPercent": 0,
+    "unit": "Cecil",
+    "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "IronCrucible",
+    "rank": 116,
+    "awakeningPercent": 0,
+    "unit": "Yuna",
+    "role": "DPS",
+    "ascension": 0
   }
 ]
