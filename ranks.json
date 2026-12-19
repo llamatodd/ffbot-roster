@@ -3246,5 +3246,61 @@
     "unit": "Yuna",
     "role": "DPS",
     "ascension": 0
+  },
+  {
+    "username": "Bantzhole",
+    "rank": 116,
+    "awakeningPercent": 0,
+    "unit": "Jill",
+    "role": "Support",
+    "ascension": 0
+  },
+  {
+    "username": "TranquilTea5245",
+    "rank": 116,
+    "awakeningPercent": 0,
+    "unit": "Margy",
+    "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "ClkWrkCuttlfish",
+    "rank": 116,
+    "awakeningPercent": 0,
+    "unit": "Dark Invoker",
+    "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "JBURLS43",
+    "rank": 116,
+    "awakeningPercent": 0,
+    "unit": "Gladio",
+    "role": "Tank",
+    "ascension": 0
+  },
+  {
+    "username": "Fishman5678",
+    "rank": 116,
+    "awakeningPercent": 0,
+    "unit": "Zidane",
+    "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "miraiGW",
+    "rank": 116,
+    "awakeningPercent": 0,
+    "unit": "Leon",
+    "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "Equilibryum",
+    "rank": 116,
+    "awakeningPercent": 0,
+    "unit": "Orlandeau",
+    "role": "DPS",
+    "ascension": 0
   }
 ]
