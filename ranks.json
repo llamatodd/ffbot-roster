@@ -3118,5 +3118,45 @@
     "unit": "Faris",
     "role": "Support",
     "ascension": 0
+  },
+  {
+    "username": "Veralion",
+    "rank": 110,
+    "awakeningPercent": 0,
+    "unit": "Yunalesca",
+    "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "LithiumLuxAeterna",
+    "rank": 110,
+    "awakeningPercent": 0,
+    "unit": "Chocobo Red",
+    "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "@StreamElements",
+    "rank": 110,
+    "awakeningPercent": 0,
+    "unit": "Garnet Summoner",
+    "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "CreamMonarch",
+    "rank": 110,
+    "awakeningPercent": 0,
+    "unit": "Basch",
+    "role": "Tank",
+    "ascension": 0
+  },
+  {
+    "username": "Hereforrage",
+    "rank": 110,
+    "awakeningPercent": 0,
+    "unit": "Palom",
+    "role": "DPS",
+    "ascension": 0
   }
 ]
