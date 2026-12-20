@@ -3478,5 +3478,13 @@
     "unit": "Freya",
     "role": "DPS",
     "ascension": 0
+  },
+  {
+    "username": "neckbeardretro",
+    "rank": 123,
+    "awakeningPercent": 0,
+    "unit": "Faris",
+    "role": "Support",
+    "ascension": 0
   }
 ]
