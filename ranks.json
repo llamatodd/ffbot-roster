@@ -3414,5 +3414,13 @@
     "unit": "Red Xiii",
     "role": "Support",
     "ascension": 0
+  },
+  {
+    "username": "Mindgerm",
+    "rank": 122,
+    "awakeningPercent": 0,
+    "unit": "Locke",
+    "role": "DPS",
+    "ascension": 0
   }
 ]
