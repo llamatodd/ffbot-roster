@@ -3326,5 +3326,13 @@
     "unit": "Umaro",
     "role": "Tank",
     "ascension": 0
+  },
+  {
+    "username": "BrutalBuckeye",
+    "rank": 119,
+    "awakeningPercent": 0,
+    "unit": "Delita",
+    "role": "Support",
+    "ascension": 0
   }
 ]
