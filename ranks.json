@@ -3374,5 +3374,21 @@
     "unit": "Garland",
     "role": "DPS",
     "ascension": 0
+  },
+  {
+    "username": "MindCawk",
+    "rank": 121,
+    "awakeningPercent": 0,
+    "unit": "Vivi",
+    "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "dogtuna",
+    "rank": 121,
+    "awakeningPercent": 0,
+    "unit": "Barret",
+    "role": "Tank",
+    "ascension": 0
   }
 ]
