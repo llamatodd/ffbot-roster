@@ -5,7 +5,7 @@
     "awakeningPercent": 978,
     "unit": "Orlandeau",
     "role": "DPS",
-    "ascension": 91
+    "ascension": 92
   },
   {
     "username": "OrgleBot",
@@ -251,8 +251,8 @@
     "username": "Sarah_Orion",
     "rank": 1,
     "awakeningPercent": 984,
-    "unit": "Cloud",
-    "role": "DPS",
+    "unit": "Minwu",
+    "role": "Healer",
     "ascension": 90
   },
   {
