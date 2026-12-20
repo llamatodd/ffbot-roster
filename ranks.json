@@ -3334,5 +3334,29 @@
     "unit": "Delita",
     "role": "Support",
     "ascension": 0
+  },
+  {
+    "username": "GaysForTrump24",
+    "rank": 119,
+    "awakeningPercent": 0,
+    "unit": "Maria",
+    "role": "Support",
+    "ascension": 0
+  },
+  {
+    "username": "EmbersArcade",
+    "rank": 119,
+    "awakeningPercent": 0,
+    "unit": "Yunalesca",
+    "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "TerminusEst",
+    "rank": 119,
+    "awakeningPercent": 0,
+    "unit": "Ozma",
+    "role": "Tank",
+    "ascension": 0
   }
 ]
