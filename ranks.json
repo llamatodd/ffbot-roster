@@ -3390,5 +3390,29 @@
     "unit": "Barret",
     "role": "Tank",
     "ascension": 0
+  },
+  {
+    "username": "sIEGzEON",
+    "rank": 121,
+    "awakeningPercent": 0,
+    "unit": "Rikku X2",
+    "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "toddsaysookeek",
+    "rank": 121,
+    "awakeningPercent": 0,
+    "unit": "Tidus",
+    "role": "Support",
+    "ascension": 0
+  },
+  {
+    "username": "Doomswake",
+    "rank": 121,
+    "awakeningPercent": 0,
+    "unit": "Red Xiii",
+    "role": "Support",
+    "ascension": 0
   }
 ]
