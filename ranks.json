@@ -1245,7 +1245,7 @@
     "awakeningPercent": 286,
     "unit": "Solanin",
     "role": "Support",
-    "ascension": 33
+    "ascension": 34
   },
   {
     "username": "Nightbot",
@@ -1253,7 +1253,7 @@
     "awakeningPercent": 310,
     "unit": "Jill",
     "role": "Support",
-    "ascension": 33
+    "ascension": 34
   },
   {
     "username": "Moobot",
@@ -1437,7 +1437,7 @@
     "awakeningPercent": 978,
     "unit": "Rude",
     "role": "Tank",
-    "ascension": 71
+    "ascension": 72
   },
   {
     "username": "FloDaddelt",
