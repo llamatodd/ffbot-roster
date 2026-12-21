@@ -517,7 +517,7 @@
     "awakeningPercent": 4,
     "unit": "Tidus",
     "role": "Support",
-    "ascension": 0
+    "ascension": 1
   },
   {
     "username": "asharnia",
@@ -3109,7 +3109,7 @@
     "awakeningPercent": 4,
     "unit": "Ovelia",
     "role": "Healer",
-    "ascension": 0
+    "ascension": 1
   },
   {
     "username": "KickBot",
