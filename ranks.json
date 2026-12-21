@@ -3526,5 +3526,13 @@
     "unit": "Locke",
     "role": "DPS",
     "ascension": 0
+  },
+  {
+    "username": "KalopsiaLoveless",
+    "rank": 124,
+    "awakeningPercent": 0,
+    "unit": "Sazh",
+    "role": "Support",
+    "ascension": 0
   }
 ]
