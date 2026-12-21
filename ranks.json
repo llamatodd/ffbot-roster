@@ -3494,5 +3494,21 @@
     "unit": "Chocobo Red",
     "role": "DPS",
     "ascension": 0
+  },
+  {
+    "username": "GudThyme",
+    "rank": 124,
+    "awakeningPercent": 0,
+    "unit": "Zidane",
+    "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "permafrostbite777",
+    "rank": 124,
+    "awakeningPercent": 0,
+    "unit": "Chocobo",
+    "role": "Healer",
+    "ascension": 0
   }
 ]
