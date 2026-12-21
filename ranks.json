@@ -3534,5 +3534,13 @@
     "unit": "Sazh",
     "role": "Support",
     "ascension": 0
+  },
+  {
+    "username": "dwimrel",
+    "rank": 124,
+    "awakeningPercent": 0,
+    "unit": "Reno",
+    "role": "DPS",
+    "ascension": 0
   }
 ]
