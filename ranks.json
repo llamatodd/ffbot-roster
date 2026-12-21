@@ -3510,5 +3510,13 @@
     "unit": "Chocobo",
     "role": "Healer",
     "ascension": 0
+  },
+  {
+    "username": "Fafrir",
+    "rank": 124,
+    "awakeningPercent": 0,
+    "unit": "Seymour Omnis",
+    "role": "DPS",
+    "ascension": 0
   }
 ]
