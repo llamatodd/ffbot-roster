@@ -3582,5 +3582,13 @@
     "unit": "Penelo",
     "role": "Support",
     "ascension": 0
+  },
+  {
+    "username": "GoodAlphy",
+    "rank": 127,
+    "awakeningPercent": 0,
+    "unit": "Cloud Dress",
+    "role": "DPS",
+    "ascension": 0
   }
 ]
