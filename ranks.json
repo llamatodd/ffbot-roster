@@ -3558,5 +3558,13 @@
     "unit": "Gladio",
     "role": "Tank",
     "ascension": 0
+  },
+  {
+    "username": "Coybold",
+    "rank": 125,
+    "awakeningPercent": 0,
+    "unit": "Chocobo Red",
+    "role": "DPS",
+    "ascension": 0
   }
 ]
