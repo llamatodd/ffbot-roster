@@ -3662,5 +3662,21 @@
     "unit": "Edea",
     "role": "Support",
     "ascension": 0
+  },
+  {
+    "username": "Tbone117",
+    "rank": 129,
+    "awakeningPercent": 0,
+    "unit": "Chocobo Fat",
+    "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "MorphMess",
+    "rank": 129,
+    "awakeningPercent": 0,
+    "unit": "Hope",
+    "role": "Healer",
+    "ascension": 0
   }
 ]
