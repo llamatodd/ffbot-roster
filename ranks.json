@@ -3213,7 +3213,7 @@
     "awakeningPercent": 6,
     "unit": "Cloud Ac",
     "role": "DPS",
-    "ascension": 2
+    "ascension": 3
   },
   {
     "username": "DEMI_FIEND_FROM_SMT_III",
@@ -3653,6 +3653,14 @@
     "awakeningPercent": 0,
     "unit": "Kiros",
     "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "xSakrificex",
+    "rank": 129,
+    "awakeningPercent": 0,
+    "unit": "Edea",
+    "role": "Support",
     "ascension": 0
   }
 ]
