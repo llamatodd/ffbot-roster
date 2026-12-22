@@ -5,7 +5,7 @@
     "awakeningPercent": 978,
     "unit": "Eiko",
     "role": "Healer",
-    "ascension": 95
+    "ascension": 96
   },
   {
     "username": "OrgleBot",
@@ -13,7 +13,7 @@
     "awakeningPercent": 452,
     "unit": "Ingus",
     "role": "Tank",
-    "ascension": 92
+    "ascension": 93
   },
   {
     "username": "dead_rabbitz",
@@ -129,7 +129,7 @@
   },
   {
     "username": "TheLoneRanger2016",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Basch",
     "role": "Tank",
@@ -169,7 +169,7 @@
   },
   {
     "username": "ColonelSpyder",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Locke",
     "role": "DPS",
@@ -337,7 +337,7 @@
   },
   {
     "username": "Jezzy123",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Lulu",
     "role": "DPS",
@@ -345,7 +345,7 @@
   },
   {
     "username": "AgainstAllToddz",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Edea",
     "role": "Support",
@@ -513,7 +513,7 @@
   },
   {
     "username": "ParamoraSen",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Tidus",
     "role": "Support",
@@ -521,7 +521,7 @@
   },
   {
     "username": "asharnia",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Yuna",
     "role": "DPS",
@@ -545,7 +545,7 @@
   },
   {
     "username": "NajaSalaheem",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Celes",
     "role": "DPS",
@@ -553,7 +553,7 @@
   },
   {
     "username": "ShizuForever",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Genesis",
     "role": "DPS",
@@ -593,7 +593,7 @@
   },
   {
     "username": "mylesgriego",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Sabin",
     "role": "Tank",
@@ -609,7 +609,7 @@
   },
   {
     "username": "Lacramore",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Cod",
     "role": "DPS",
@@ -745,7 +745,7 @@
   },
   {
     "username": "TVultus",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Rosa",
     "role": "Healer",
@@ -801,7 +801,7 @@
   },
   {
     "username": "Mistah_Jay",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Vincent",
     "role": "DPS",
@@ -865,7 +865,7 @@
   },
   {
     "username": "Veskurbino",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Lightning",
     "role": "DPS",
@@ -881,7 +881,7 @@
   },
   {
     "username": "big_chungus19283746",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Ward",
     "role": "DPS",
@@ -969,7 +969,7 @@
   },
   {
     "username": "mikeydoesvoices",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Genesis",
     "role": "DPS",
@@ -985,7 +985,7 @@
   },
   {
     "username": "xGwydionFrostx",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Jill",
     "role": "Support",
@@ -993,7 +993,7 @@
   },
   {
     "username": "Mr_camsteak",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Yuna X2",
     "role": "DPS",
@@ -1049,7 +1049,7 @@
   },
   {
     "username": "Vanitias",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Genesis",
     "role": "DPS",
@@ -1073,7 +1073,7 @@
   },
   {
     "username": "Iightberry",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Yuna",
     "role": "DPS",
@@ -1281,7 +1281,7 @@
   },
   {
     "username": "Mylios",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Emperor",
     "role": "DPS",
@@ -1289,7 +1289,7 @@
   },
   {
     "username": "HelloTonka",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Cod",
     "role": "DPS",
@@ -1305,7 +1305,7 @@
   },
   {
     "username": "sillynix",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Jill",
     "role": "Support",
@@ -1353,7 +1353,7 @@
   },
   {
     "username": "mia__leeloo",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Auron",
     "role": "Tank",
@@ -1361,7 +1361,7 @@
   },
   {
     "username": "Hazard1121",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Genesis",
     "role": "DPS",
@@ -1369,7 +1369,7 @@
   },
   {
     "username": "TheRenHojo",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Cod",
     "role": "DPS",
@@ -1465,7 +1465,7 @@
   },
   {
     "username": "ScionOath",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Reno",
     "role": "DPS",
@@ -1481,7 +1481,7 @@
   },
   {
     "username": "Elbody",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Fran",
     "role": "DPS",
@@ -1521,7 +1521,7 @@
   },
   {
     "username": "Heuto",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Tidus",
     "role": "Support",
@@ -1537,7 +1537,7 @@
   },
   {
     "username": "AweShrimpnGrits",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Aeris",
     "role": "Healer",
@@ -1609,7 +1609,7 @@
   },
   {
     "username": "ChaoticCalling",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Sephiroth",
     "role": "DPS",
@@ -1625,7 +1625,7 @@
   },
   {
     "username": "bayarea124",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Hope",
     "role": "Healer",
@@ -1633,7 +1633,7 @@
   },
   {
     "username": "tacotraplord",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Genesis",
     "role": "DPS",
@@ -1665,7 +1665,7 @@
   },
   {
     "username": "WhiteDragoon01",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Tifa",
     "role": "DPS",
@@ -1681,7 +1681,7 @@
   },
   {
     "username": "kiklol86",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Tifa",
     "role": "DPS",
@@ -1801,7 +1801,7 @@
   },
   {
     "username": "Bakurraa",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Jill",
     "role": "Support",
@@ -1881,7 +1881,7 @@
   },
   {
     "username": "OldbrickRonsenburg",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Cloud",
     "role": "DPS",
@@ -1897,7 +1897,7 @@
   },
   {
     "username": "StarNiight",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Basch",
     "role": "Tank",
@@ -1905,7 +1905,7 @@
   },
   {
     "username": "lukesmissinghand87",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Chocobo Black",
     "role": "Tank",
@@ -1969,7 +1969,7 @@
   },
   {
     "username": "FroBanger",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Ace",
     "role": "DPS",
@@ -1977,7 +1977,7 @@
   },
   {
     "username": "suaceface",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Rufus",
     "role": "DPS",
@@ -2041,7 +2041,7 @@
   },
   {
     "username": "InnerKnightmare",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Yshtola",
     "role": "DPS",
@@ -2049,7 +2049,7 @@
   },
   {
     "username": "Abelnox",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Dangerniel",
     "role": "Tank",
@@ -2081,7 +2081,7 @@
   },
   {
     "username": "vaalmoon",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Solanin",
     "role": "Support",
@@ -2097,7 +2097,7 @@
   },
   {
     "username": "MossyCreek42",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Domino",
     "role": "Tank",
@@ -2241,7 +2241,7 @@
   },
   {
     "username": "ChibiElemental",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Gogo",
     "role": "DPS",
@@ -2249,7 +2249,7 @@
   },
   {
     "username": "Meownzies",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Balthier",
     "role": "Tank",
@@ -2313,7 +2313,7 @@
   },
   {
     "username": "fFoxfire",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Leon",
     "role": "DPS",
@@ -2329,7 +2329,7 @@
   },
   {
     "username": "zgord_celt_s",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Aeris",
     "role": "Healer",
@@ -2337,7 +2337,7 @@
   },
   {
     "username": "GlacialHart",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Rydia",
     "role": "DPS",
@@ -2417,7 +2417,7 @@
   },
   {
     "username": "KupoKarnage",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Metuba",
     "role": "Support",
@@ -2569,7 +2569,7 @@
   },
   {
     "username": "Ptree07",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Locke",
     "role": "DPS",
@@ -2577,7 +2577,7 @@
   },
   {
     "username": "swumpuss",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Dangerniel",
     "role": "Tank",
@@ -2657,7 +2657,7 @@
   },
   {
     "username": "earlyafternunes",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Pupu",
     "role": "Healer",
@@ -3009,7 +3009,7 @@
   },
   {
     "username": "SWTopher",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Snow",
     "role": "Tank",
@@ -3025,7 +3025,7 @@
   },
   {
     "username": "rose_canvas",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Ace",
     "role": "DPS",
@@ -3057,7 +3057,7 @@
   },
   {
     "username": "BotRix",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Edge",
     "role": "DPS",
@@ -3065,7 +3065,7 @@
   },
   {
     "username": "LordDonkyPunch",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Yuna X2",
     "role": "DPS",
@@ -3081,7 +3081,7 @@
   },
   {
     "username": "Swisscheeze56",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Blank",
     "role": "DPS",
@@ -3097,7 +3097,7 @@
   },
   {
     "username": "Snoochie86",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Eiko",
     "role": "Healer",
@@ -3105,15 +3105,15 @@
   },
   {
     "username": "bigknockaz",
-    "rank": 60,
-    "awakeningPercent": 4,
+    "rank": 46,
+    "awakeningPercent": 6,
     "unit": "Ovelia",
     "role": "Healer",
     "ascension": 1
   },
   {
     "username": "KickBot",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Faris",
     "role": "Support",
@@ -3121,7 +3121,7 @@
   },
   {
     "username": "Veralion",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Yunalesca",
     "role": "DPS",
@@ -3129,15 +3129,15 @@
   },
   {
     "username": "LithiumLuxAeterna",
-    "rank": 90,
-    "awakeningPercent": 2,
+    "rank": 61,
+    "awakeningPercent": 4,
     "unit": "Zack",
     "role": "Tank",
     "ascension": 1
   },
   {
     "username": "@StreamElements",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Garnet Summoner",
     "role": "DPS",
@@ -3149,7 +3149,7 @@
     "awakeningPercent": 6,
     "unit": "Torgal",
     "role": "Support",
-    "ascension": 0
+    "ascension": 1
   },
   {
     "username": "Hereforrage",
@@ -3169,7 +3169,7 @@
   },
   {
     "username": "EmptySpiral14w",
-    "rank": 60,
+    "rank": 61,
     "awakeningPercent": 4,
     "unit": "Galuf",
     "role": "Tank",
@@ -3369,7 +3369,7 @@
   },
   {
     "username": "HumongousFungous420",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Garland",
     "role": "DPS",
@@ -3393,7 +3393,7 @@
   },
   {
     "username": "sIEGzEON",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Rikku X2",
     "role": "DPS",
@@ -3417,7 +3417,7 @@
   },
   {
     "username": "Mindgerm",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Locke",
     "role": "DPS",
@@ -3513,7 +3513,7 @@
   },
   {
     "username": "Fafrir",
-    "rank": 90,
+    "rank": 91,
     "awakeningPercent": 2,
     "unit": "Seymour Omnis",
     "role": "DPS",
@@ -3629,6 +3629,30 @@
     "awakeningPercent": 0,
     "unit": "Snow",
     "role": "Tank",
+    "ascension": 0
+  },
+  {
+    "username": "Mr_paroxysm",
+    "rank": 129,
+    "awakeningPercent": 0,
+    "unit": "Chocobo",
+    "role": "Healer",
+    "ascension": 0
+  },
+  {
+    "username": "NJFChipperPoopyCon",
+    "rank": 129,
+    "awakeningPercent": 0,
+    "unit": "Firion",
+    "role": "Tank",
+    "ascension": 0
+  },
+  {
+    "username": "summonerofend",
+    "rank": 129,
+    "awakeningPercent": 0,
+    "unit": "Kiros",
+    "role": "DPS",
     "ascension": 0
   }
 ]
