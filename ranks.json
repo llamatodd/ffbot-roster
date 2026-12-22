@@ -3678,5 +3678,21 @@
     "unit": "Hope",
     "role": "Healer",
     "ascension": 0
+  },
+  {
+    "username": "redoni357",
+    "rank": 129,
+    "awakeningPercent": 0,
+    "unit": "Marcus",
+    "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "Victorsharp668",
+    "rank": 129,
+    "awakeningPercent": 0,
+    "unit": "Tidus",
+    "role": "Support",
+    "ascension": 0
   }
 ]
