@@ -3133,7 +3133,7 @@
     "awakeningPercent": 2,
     "unit": "Zack",
     "role": "Tank",
-    "ascension": 0
+    "ascension": 1
   },
   {
     "username": "@StreamElements",
@@ -3605,6 +3605,30 @@
     "awakeningPercent": 0,
     "unit": "Ace",
     "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "Anira92",
+    "rank": 129,
+    "awakeningPercent": 0,
+    "unit": "Faris",
+    "role": "Support",
+    "ascension": 0
+  },
+  {
+    "username": "Table_Lamp",
+    "rank": 129,
+    "awakeningPercent": 0,
+    "unit": "Vincent",
+    "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "ShadowPGP",
+    "rank": 129,
+    "awakeningPercent": 0,
+    "unit": "Snow",
+    "role": "Tank",
     "ascension": 0
   }
 ]
