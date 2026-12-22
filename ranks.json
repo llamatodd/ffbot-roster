@@ -3,8 +3,8 @@
     "username": "llamatodd",
     "rank": 4,
     "awakeningPercent": 978,
-    "unit": "Eiko",
-    "role": "Healer",
+    "unit": "Orlandeau",
+    "role": "DPS",
     "ascension": 96
   },
   {
@@ -1245,7 +1245,7 @@
     "awakeningPercent": 286,
     "unit": "Solanin",
     "role": "Support",
-    "ascension": 36
+    "ascension": 37
   },
   {
     "username": "Nightbot",
@@ -1253,7 +1253,7 @@
     "awakeningPercent": 310,
     "unit": "Jill",
     "role": "Support",
-    "ascension": 36
+    "ascension": 37
   },
   {
     "username": "Moobot",
