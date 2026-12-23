@@ -1,7 +1,7 @@
 [
   {
     "username": "llamatodd",
-    "rank": 4,
+    "rank": 5,
     "awakeningPercent": 978,
     "unit": "Orlandeau",
     "role": "DPS",
@@ -410,14 +410,14 @@
   {
     "username": "SnoochieBoochie_",
     "rank": 4,
-    "awakeningPercent": 978,
+    "awakeningPercent": 980,
     "unit": "Exdeath",
     "role": "",
     "ascension": 88
   },
   {
     "username": "seika",
-    "rank": 4,
+    "rank": 5,
     "awakeningPercent": 978,
     "unit": "Thancred",
     "role": "Tank",
@@ -1497,7 +1497,7 @@
   },
   {
     "username": "Starbuk",
-    "rank": 4,
+    "rank": 5,
     "awakeningPercent": 978,
     "unit": "Exdeath",
     "role": "",
