@@ -3694,5 +3694,13 @@
     "unit": "Tidus",
     "role": "Support",
     "ascension": 0
+  },
+  {
+    "username": "mckinsey_xiv",
+    "rank": 129,
+    "awakeningPercent": 0,
+    "unit": "Chocobo Black",
+    "role": "Tank",
+    "ascension": 0
   }
 ]
