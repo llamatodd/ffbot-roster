@@ -3,9 +3,9 @@
     "username": "llamatodd",
     "rank": 6,
     "awakeningPercent": 978,
-    "unit": "Orlandeau",
-    "role": "DPS",
-    "ascension": 98
+    "unit": "Tidus",
+    "role": "Support",
+    "ascension": 99
   },
   {
     "username": "OrgleBot",
@@ -13,7 +13,7 @@
     "awakeningPercent": 452,
     "unit": "Ingus",
     "role": "Tank",
-    "ascension": 95
+    "ascension": 96
   },
   {
     "username": "dead_rabbitz",
@@ -1245,7 +1245,7 @@
     "awakeningPercent": 286,
     "unit": "Solanin",
     "role": "Support",
-    "ascension": 39
+    "ascension": 40
   },
   {
     "username": "Nightbot",
@@ -1253,7 +1253,7 @@
     "awakeningPercent": 310,
     "unit": "Jill",
     "role": "Support",
-    "ascension": 39
+    "ascension": 40
   },
   {
     "username": "Moobot",
