@@ -1300,7 +1300,7 @@
     "rank": 9,
     "awakeningPercent": 544,
     "unit": "Exdeath",
-    "role": "",
+    "role": "DPS",
     "ascension": 32
   },
   {
@@ -1500,7 +1500,7 @@
     "rank": 5,
     "awakeningPercent": 982,
     "unit": "Exdeath",
-    "role": "",
+    "role": "DPS",
     "ascension": 53
   },
   {
@@ -2692,7 +2692,7 @@
     "rank": 129,
     "awakeningPercent": 0,
     "unit": "Citillara",
-    "role": "",
+    "role": "Healer",
     "ascension": 0
   },
   {
