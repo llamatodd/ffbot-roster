@@ -5,7 +5,7 @@
     "awakeningPercent": 978,
     "unit": "Tidus",
     "role": "Support",
-    "ascension": 100
+    "ascension": 101
   },
   {
     "username": "OrgleBot",
@@ -13,7 +13,7 @@
     "awakeningPercent": 452,
     "unit": "Ingus",
     "role": "Tank",
-    "ascension": 97
+    "ascension": 98
   },
   {
     "username": "dead_rabbitz",
@@ -1245,7 +1245,7 @@
     "awakeningPercent": 286,
     "unit": "Solanin",
     "role": "Support",
-    "ascension": 41
+    "ascension": 42
   },
   {
     "username": "Nightbot",
@@ -1253,7 +1253,7 @@
     "awakeningPercent": 310,
     "unit": "Jill",
     "role": "Support",
-    "ascension": 41
+    "ascension": 42
   },
   {
     "username": "Moobot",
@@ -1300,7 +1300,7 @@
     "rank": 9,
     "awakeningPercent": 544,
     "unit": "Exdeath",
-    "role": "DPS",
+    "role": "Tank",
     "ascension": 32
   },
   {
@@ -1500,7 +1500,7 @@
     "rank": 5,
     "awakeningPercent": 982,
     "unit": "Exdeath",
-    "role": "DPS",
+    "role": "Tank",
     "ascension": 53
   },
   {
