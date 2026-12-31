@@ -251,8 +251,8 @@
     "username": "Sarah_Orion",
     "rank": 3,
     "awakeningPercent": 986,
-    "unit": "Cor",
-    "role": "DPS",
+    "unit": "Barbariccia",
+    "role": "Tank",
     "ascension": 98
   },
   {
@@ -1435,7 +1435,7 @@
     "username": "Astaemos",
     "rank": 1,
     "awakeningPercent": 990,
-    "unit": "Lulu",
+    "unit": "Terra",
     "role": "DPS",
     "ascension": 77
   },
