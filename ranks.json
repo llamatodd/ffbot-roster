@@ -250,9 +250,9 @@
   {
     "username": "Sarah_Orion",
     "rank": 3,
-    "awakeningPercent": 984,
-    "unit": "Barbariccia",
-    "role": "Tank",
+    "awakeningPercent": 986,
+    "unit": "Cor",
+    "role": "DPS",
     "ascension": 97
   },
   {
@@ -409,7 +409,7 @@
   },
   {
     "username": "SnoochieBoochie_",
-    "rank": 3,
+    "rank": 4,
     "awakeningPercent": 984,
     "unit": "Dangerniel",
     "role": "Tank",
