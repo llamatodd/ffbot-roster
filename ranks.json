@@ -3,9 +3,9 @@
     "username": "llamatodd",
     "rank": 6,
     "awakeningPercent": 978,
-    "unit": "Tidus",
-    "role": "Support",
-    "ascension": 103
+    "unit": "Exdeath",
+    "role": "Tank",
+    "ascension": 104
   },
   {
     "username": "OrgleBot",
@@ -13,7 +13,7 @@
     "awakeningPercent": 452,
     "unit": "Ingus",
     "role": "Tank",
-    "ascension": 100
+    "ascension": 101
   },
   {
     "username": "dead_rabbitz",
@@ -709,7 +709,7 @@
     "awakeningPercent": 234,
     "unit": "Ovelia",
     "role": "Healer",
-    "ascension": 27
+    "ascension": 28
   },
   {
     "username": "meowmew_lamew",
@@ -1245,7 +1245,7 @@
     "awakeningPercent": 286,
     "unit": "Solanin",
     "role": "Support",
-    "ascension": 44
+    "ascension": 45
   },
   {
     "username": "Nightbot",
@@ -1253,7 +1253,7 @@
     "awakeningPercent": 310,
     "unit": "Jill",
     "role": "Support",
-    "ascension": 44
+    "ascension": 45
   },
   {
     "username": "Moobot",
