@@ -3710,5 +3710,13 @@
     "unit": "Torgal",
     "role": "Support",
     "ascension": 0
+  },
+  {
+    "username": "WanderingNewbie",
+    "rank": 129,
+    "awakeningPercent": 0,
+    "unit": "Kain",
+    "role": "DPS",
+    "ascension": 0
   }
 ]
