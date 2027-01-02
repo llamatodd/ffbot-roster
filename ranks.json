@@ -3750,5 +3750,29 @@
     "unit": "Pupu",
     "role": "Healer",
     "ascension": 0
+  },
+  {
+    "username": "BRANBRAN_HUZZAH",
+    "rank": 129,
+    "awakeningPercent": 0,
+    "unit": "Sephiroth",
+    "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "Joshisbored",
+    "rank": 129,
+    "awakeningPercent": 0,
+    "unit": "Cecil Paladin",
+    "role": "Healer",
+    "ascension": 0
+  },
+  {
+    "username": "GigachudTV",
+    "rank": 129,
+    "awakeningPercent": 0,
+    "unit": "Seifer",
+    "role": "DPS",
+    "ascension": 0
   }
 ]
