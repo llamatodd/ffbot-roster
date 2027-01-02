@@ -3,8 +3,8 @@
     "username": "llamatodd",
     "rank": 5,
     "awakeningPercent": 982,
-    "unit": "Orlandeau",
-    "role": "DPS",
+    "unit": "Tidus",
+    "role": "Support",
     "ascension": 105
   },
   {
@@ -3213,7 +3213,7 @@
     "awakeningPercent": 6,
     "unit": "Cloud Ac",
     "role": "DPS",
-    "ascension": 3
+    "ascension": 4
   },
   {
     "username": "DEMI_FIEND_FROM_SMT_III",
@@ -3780,6 +3780,22 @@
     "rank": 129,
     "awakeningPercent": 0,
     "unit": "Estinien",
+    "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "JJBEATSVT",
+    "rank": 129,
+    "awakeningPercent": 0,
+    "unit": "Rosa",
+    "role": "Healer",
+    "ascension": 0
+  },
+  {
+    "username": "AtheriusGaming",
+    "rank": 129,
+    "awakeningPercent": 0,
+    "unit": "Tellah",
     "role": "DPS",
     "ascension": 0
   }
