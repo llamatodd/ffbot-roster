@@ -3515,7 +3515,7 @@
     "username": "Fafrir",
     "rank": 92,
     "awakeningPercent": 2,
-    "unit": "Rubicante",
+    "unit": "Relm",
     "role": "DPS",
     "ascension": 0
   },
@@ -3772,6 +3772,14 @@
     "rank": 129,
     "awakeningPercent": 0,
     "unit": "Seifer",
+    "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "ReluctantWatchman",
+    "rank": 129,
+    "awakeningPercent": 0,
+    "unit": "Estinien",
     "role": "DPS",
     "ascension": 0
   }
