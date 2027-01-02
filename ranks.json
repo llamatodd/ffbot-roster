@@ -3726,5 +3726,13 @@
     "unit": "Chocobo Fat",
     "role": "DPS",
     "ascension": 0
+  },
+  {
+    "username": "lightferret",
+    "rank": 129,
+    "awakeningPercent": 0,
+    "unit": "Zell",
+    "role": "DPS",
+    "ascension": 0
   }
 ]
