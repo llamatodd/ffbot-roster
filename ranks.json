@@ -3101,7 +3101,7 @@
     "awakeningPercent": 6,
     "unit": "Eiko",
     "role": "Healer",
-    "ascension": 1
+    "ascension": 2
   },
   {
     "username": "bigknockaz",
@@ -3813,6 +3813,14 @@
     "awakeningPercent": 0,
     "unit": "Tellah",
     "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "devilnred",
+    "rank": 130,
+    "awakeningPercent": 0,
+    "unit": "Red Xiii",
+    "role": "Support",
     "ascension": 0
   }
 ]
