@@ -3,16 +3,16 @@
     "username": "llamatodd",
     "rank": 5,
     "awakeningPercent": 982,
-    "unit": "Tidus",
-    "role": "Support",
+    "unit": "Clive",
+    "role": "DPS",
     "ascension": 105
   },
   {
     "username": "OrgleBot",
     "rank": 10,
     "awakeningPercent": 452,
-    "unit": "Ingus",
-    "role": "Tank",
+    "unit": "Jecht",
+    "role": "DPS",
     "ascension": 102
   },
   {
@@ -1243,15 +1243,15 @@
     "username": "Fossabot",
     "rank": 14,
     "awakeningPercent": 286,
-    "unit": "Solanin",
-    "role": "Support",
+    "unit": "Freya",
+    "role": "DPS",
     "ascension": 46
   },
   {
     "username": "Nightbot",
     "rank": 13,
     "awakeningPercent": 310,
-    "unit": "Jill",
+    "unit": "Joshua",
     "role": "Support",
     "ascension": 46
   },
