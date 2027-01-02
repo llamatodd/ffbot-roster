@@ -867,7 +867,7 @@
     "username": "Veskurbino",
     "rank": 64,
     "awakeningPercent": 4,
-    "unit": "Lightning",
+    "unit": "Tifa Ac",
     "role": "DPS",
     "ascension": 0
   },
@@ -3821,6 +3821,30 @@
     "awakeningPercent": 0,
     "unit": "Red Xiii",
     "role": "Support",
+    "ascension": 0
+  },
+  {
+    "username": "Molaag_Bal",
+    "rank": 130,
+    "awakeningPercent": 0,
+    "unit": "Kiros",
+    "role": "DPS",
+    "ascension": 0
+  },
+  {
+    "username": "FrankFenham6378",
+    "rank": 130,
+    "awakeningPercent": 0,
+    "unit": "Joshua",
+    "role": "Support",
+    "ascension": 0
+  },
+  {
+    "username": "Boneless_Tony",
+    "rank": 130,
+    "awakeningPercent": 0,
+    "unit": "Fang",
+    "role": "DPS",
     "ascension": 0
   }
 ]
